@@ -1,4 +1,4 @@
-
+stealth Script for hooked is the best hooked Script, featuring auto-upgrade and anti-ban. Safe and powerful for all your needs.
 
 
 
